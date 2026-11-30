@@ -66,8 +66,9 @@ export default function Hero() {
             className="mt-6 max-w-xl text-base leading-relaxed text-emerald-50/80 sm:text-lg"
           >
             El token <span className="font-semibold text-emerald-300">$EMRA</span> (ERC-20)
-            convierte esmeraldas certificadas custodiadas en la bóveda de un banco en un
-            activo digital líquido, transparente y accesible para todos.
+            convierte esmeraldas de Brasil certificadas, custodiadas en la bóveda de
+            Stalburo en Paraguay, en un activo digital líquido, transparente y accesible
+            para todos.
           </motion.p>
 
           <motion.div
@@ -100,7 +101,7 @@ export default function Hero() {
             animate="visible"
             className="mt-10 flex flex-wrap gap-3"
           >
-            {['ERC-20', '1 EMRA = 1 USDT', 'Bóveda bancaria', 'Origen Muzo'].map((chip) => (
+            {['ERC-20', '1 EMRA = 1 USDT', 'Bóveda Stalburo · Paraguay', 'Origen Brasil'].map((chip) => (
               <span
                 key={chip}
                 className="rounded-full border border-emerald-400/20 bg-[#062017]/70 px-4 py-1.5 text-xs font-medium tracking-wide text-emerald-200/80 backdrop-blur-sm"

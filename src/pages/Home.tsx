@@ -3,6 +3,7 @@ import WhatsAppButton from '../components/WhatsAppButton'
 import Hero from '../sections/Hero'
 import Stats from '../sections/Stats'
 import Backing from '../sections/Backing'
+import Compliance from '../sections/Compliance'
 import TokenShowcase from '../sections/TokenShowcase'
 import SwapSection from '../sections/SwapSection'
 import Emeralds from '../sections/Emeralds'
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <Stats />
         <Backing />
+        <Compliance />
         <TokenShowcase />
         <SwapSection />
         <Emeralds />

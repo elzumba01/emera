@@ -1,12 +1,13 @@
 import { motion } from 'framer-motion'
-import { Mountain, TrendingUp, Globe2, Sparkles } from 'lucide-react'
+import { Mountain, TrendingUp, Globe2, Sparkles, Images } from 'lucide-react'
 import Reveal from '../components/Reveal'
+import { DRIVE_PHOTOS_LINK } from '../config'
 
 const FACTS = [
   {
     icon: Mountain,
-    title: 'Origen Muzo, Colombia',
-    text: 'Las minas de Muzo producen las esmeraldas más codiciadas del planeta, famosas por su verde profundo y su excepcional transparencia.',
+    title: 'Origen Brasil',
+    text: 'Nuestras esmeraldas provienen de Brasil, uno de los mayores y más reconocidos productores de esmeraldas del mundo, con yacimientos legendarios en Minas Gerais, Bahía y Goiás.',
   },
   {
     icon: TrendingUp,
@@ -67,6 +68,18 @@ export default function Emeralds() {
                 </Reveal>
               ))}
             </div>
+
+            <Reveal delay={0.4}>
+              <a
+                href={DRIVE_PHOTOS_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="gold-border mt-8 inline-flex items-center gap-2.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-7 py-3.5 text-sm font-semibold text-emerald-100 transition-all duration-300 hover:scale-[1.03] hover:bg-emerald-500/20"
+              >
+                <Images className="h-5 w-5 text-emerald-300" />
+                Ver fotos de las piezas reales
+              </a>
+            </Reveal>
           </div>
 
           {/* Imagen de cristales */}
@@ -78,17 +91,17 @@ export default function Emeralds() {
             >
               <img
                 src="/assets/emeralds-rough.png"
-                alt="Cristales de esmeralda en bruto de origen colombiano"
+                alt="Cristales de esmeralda en bruto de origen brasileño"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#04120c]/85 via-transparent to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                 <p className="font-display text-lg font-bold tracking-widest text-gold-gradient sm:text-xl">
-                  ESMERALDAS COLOMBIANAS
+                  ESMERALDAS DE BRASIL
                 </p>
                 <p className="mt-1 text-sm text-emerald-100/70">
-                  El estándar de calidad más alto del mundo gemológico.
+                  De los yacimientos brasileños a la blockchain.
                 </p>
               </div>
             </motion.div>

@@ -103,7 +103,7 @@ export default function TokenShowcase() {
                 />
               </motion.div>
               <p className="mt-5 text-center text-xs uppercase tracking-[0.3em] text-emerald-200/50">
-                Certified Physical Emerald NFT · Origen Muzo
+                Certified Physical Emerald NFT · Origen Brasil
               </p>
             </div>
           </Reveal>

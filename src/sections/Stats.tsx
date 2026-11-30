@@ -34,16 +34,16 @@ const STATS = [
   { value: 100, suffix: '%', label: 'Respaldo en activos reales', sub: 'Esmeraldas físicas certificadas' },
   { value: 1, suffix: ' USDT', label: 'Precio por token EMRA', sub: 'Valor estable y transparente' },
   { value: 24, suffix: '/7', label: 'Liquidez digital', sub: 'Compra y venta sin fronteras' },
-  { value: 1, suffix: '', label: 'Bóveda bancaria', sub: 'Custodia de máxima seguridad' },
+  { value: 1, suffix: '', label: 'Bóveda Stalburo', sub: 'Custodia segura en Paraguay' },
 ]
 
 const MARQUEE = [
   'ESMERALDAS REALES',
   'TOKEN ERC-20',
   'RESPALDO 100%',
-  'BÓVEDA BANCARIA',
+  'BÓVEDA STALBURO · PARAGUAY',
   '1 EMRA = 1 USDT',
-  'ORIGEN MUZO',
+  'ORIGEN BRASIL',
   'FRAKXEL',
 ]
 

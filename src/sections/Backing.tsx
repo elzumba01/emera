@@ -5,8 +5,8 @@ import Reveal from '../components/Reveal'
 const FEATURES = [
   {
     icon: Vault,
-    title: 'Bóveda bancaria',
-    text: 'Las esmeraldas que respaldan cada token EMRA están custodiadas en la bóveda de un banco, con protocolos de seguridad de nivel institucional.',
+    title: 'Bóveda Stalburo — Paraguay',
+    text: 'Las esmeraldas que respaldan cada token EMRA se encuentran físicamente en la bóveda de la empresa Stalburo en Paraguay, con custodia profesional y protocolos de seguridad de alto nivel.',
   },
   {
     icon: ShieldCheck,
@@ -43,7 +43,7 @@ export default function Backing() {
             >
               <img
                 src="/assets/vault.png"
-                alt="Bóveda bancaria con esmeraldas custodiadas"
+                alt="Bóveda de Stalburo en Paraguay con esmeraldas custodiadas"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
@@ -67,13 +67,13 @@ export default function Backing() {
               </p>
               <h2 className="font-display mt-4 text-3xl font-bold leading-tight text-emerald-50 sm:text-4xl md:text-5xl">
                 Un token, <span className="text-emerald-gradient">esmeraldas reales</span> en
-                la bóveda de un banco
+                la bóveda de Stalburo, Paraguay
               </h2>
               <p className="mt-5 leading-relaxed text-emerald-100/70">
                 EMERA by Frakxel nace para unir dos mundos: la solidez milenaria de las
                 esmeraldas y la agilidad de la tecnología blockchain. Cada EMRA está
-                respaldado al 100% por esmeraldas físicas, debidamente certificadas y
-                custodiadas en una bóveda bancaria.
+                respaldado al 100% por esmeraldas físicas de origen brasileño, debidamente
+                certificadas y custodiadas en la bóveda de la empresa Stalburo en Paraguay.
               </p>
             </Reveal>
 

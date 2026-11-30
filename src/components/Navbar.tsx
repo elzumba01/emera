@@ -5,6 +5,7 @@ import { Gem, Menu, X } from 'lucide-react'
 const LINKS = [
   { href: '#inicio', label: 'Inicio' },
   { href: '#respaldo', label: 'Respaldo' },
+  { href: '#cumplimiento', label: 'Cumplimiento' },
   { href: '#token', label: 'Token' },
   { href: '#swap', label: 'Swap' },
   { href: '#esmeraldas', label: 'Esmeraldas' },

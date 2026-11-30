@@ -16,3 +16,10 @@ export const TOKEN = {
   priceUsdt: 1,
   by: 'Frakxel',
 }
+
+// Galería de fotos de las piezas físicas (Google Drive)
+export const DRIVE_PHOTOS_LINK =
+  'https://drive.google.com/drive/folders/1IcyZkE0i1cLSDTrWNmMDpAFiv0QwwRb9'
+
+// Registro de Sujeto Obligado ante SEPRELAD (Paraguay)
+export const SEPRELAD_ID = '480'
