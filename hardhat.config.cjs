@@ -16,13 +16,13 @@ module.exports = {
     hardhat: {},
     // Testnet de Polygon (pruebas gratis con POL de faucet)
     amoy: {
-      url: AMOY_RPC_URL || 'https://rpc-amoy.polygon.technology',
+      url: AMOY_RPC_URL || 'https://polygon-amoy-bor-rpc.publicnode.com',
       chainId: 80002,
       accounts: PRIVATE_KEY ? [PRIVATE_KEY] : [],
     },
     // Polygon mainnet (red de producción)
     polygon: {
-      url: POLYGON_RPC_URL || 'https://polygon-rpc.com',
+      url: POLYGON_RPC_URL || 'https://polygon.drpc.org',
       chainId: 137,
       accounts: PRIVATE_KEY ? [PRIVATE_KEY] : [],
     },

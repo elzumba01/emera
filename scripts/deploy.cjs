@@ -17,24 +17,34 @@ const path = require('path')
 const { ethers, network, run } = require('hardhat')
 
 // USDT oficial en Polygon mainnet (6 decimales)
-const USDT_POLYGON = '0xc2132D05D31c914A87C6611C10748AEb04B58e8F'
+const USDT_POLYGON = '0xc2132D05D31c914a87C6611C10748AEb04B58e8F'
 
 async function main() {
   const [deployer] = await ethers.getSigners()
-  const usdtAddress = process.env.USDT_ADDRESS || USDT_POLYGON
+  const usdtAddress = ethers.getAddress(
+    (process.env.USDT_ADDRESS || USDT_POLYGON).toLowerCase()
+  )
   const initialSupply = BigInt(process.env.INITIAL_SUPPLY || '1000000')
 
   console.log('Red:            ', network.name)
   console.log('Deployer:       ', deployer.address)
   console.log('USDT:           ', usdtAddress)
-  console.log('Supply inicial: ', initialSupply.toString(), 'EMRA')
 
-  // 1. Token EMRA
-  const EmeraToken = await ethers.getContractFactory('EmeraToken')
-  const emra = await EmeraToken.deploy(initialSupply)
-  await emra.waitForDeployment()
-  const emraAddress = await emra.getAddress()
-  console.log('\n✅ EmeraToken (EMRA):', emraAddress)
+  // 1. Token EMRA (o reutilizar uno ya desplegado con EXISTING_EMRA)
+  let emraAddress
+  let emra
+  if (process.env.EXISTING_EMRA) {
+    emraAddress = ethers.getAddress(process.env.EXISTING_EMRA.toLowerCase())
+    emra = await ethers.getContractAt('EmeraToken', emraAddress)
+    console.log('\n♻️  Reutilizando EmeraToken:', emraAddress)
+  } else {
+    console.log('Supply inicial: ', initialSupply.toString(), 'EMRA')
+    const EmeraToken = await ethers.getContractFactory('EmeraToken')
+    emra = await EmeraToken.deploy(initialSupply)
+    await emra.waitForDeployment()
+    emraAddress = await emra.getAddress()
+    console.log('\n✅ EmeraToken (EMRA):', emraAddress)
+  }
 
   // 2. Contrato de venta (swap)
   const EmraSale = await ethers.getContractFactory('EmraSale')
@@ -66,6 +76,24 @@ async function main() {
   const file = path.join(dir, `${network.name}.json`)
   fs.writeFileSync(file, JSON.stringify(data, null, 2))
   console.log('\n📄 Guardado en', file)
+
+  // 5. Escribir las direcciones en la web (activa el swap automáticamente)
+  if (network.name === 'polygon' || network.name === 'amoy') {
+    const deployedTs = `/**
+ * Direcciones de los contratos desplegados.
+ * Este archivo lo sobrescribe automáticamente \`scripts/deploy.cjs\`
+ * tras cada despliegue. No es secreto: son direcciones públicas.
+ */
+export const DEPLOYED = {
+  emra: '${emraAddress}',
+  sale: '${saleAddress}',
+  usdt: '${usdtAddress}',
+  network: '${network.name}',
+} as const
+`
+    fs.writeFileSync(path.join(__dirname, '..', 'src', 'lib', 'deployed.ts'), deployedTs)
+    console.log('🌐 Web actualizada: src/lib/deployed.ts (swap activado)')
+  }
 
   console.log('\n👉 Completa en tu .env para activar el swap en la web:')
   console.log(`   VITE_EMRA_ADDRESS=${emraAddress}`)
