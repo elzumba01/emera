@@ -9,6 +9,7 @@ const LINKS = [
   { href: '#token', label: 'Token' },
   { href: '#swap', label: 'Swap' },
   { href: '#esmeraldas', label: 'Esmeraldas' },
+  { href: '#galeria', label: 'Galería' },
 ]
 
 export default function Navbar() {

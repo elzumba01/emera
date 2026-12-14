@@ -41,7 +41,7 @@ export default function TokenShowcase() {
               </h2>
               <p className="mt-5 leading-relaxed text-emerald-100/70">
                 EMRA es un token <strong className="text-emerald-300">ERC-20</strong> emitido
-                sobre Ethereum. Su precio de referencia es de{' '}
+                sobre Polygon. Su precio de referencia es de{' '}
                 <strong className="text-emerald-300">1 USDT por token</strong> y su valor está
                 anclado a esmeraldas físicas reales, certificadas y custodiadas
                 profesionalmente.
@@ -69,9 +69,9 @@ export default function TokenShowcase() {
 
             <Reveal delay={0.3}>
               <p className="mt-8 rounded-xl border border-emerald-500/20 bg-emerald-500/5 p-4 text-xs leading-relaxed text-emerald-100/60">
-                El contrato inteligente de EMRA se encuentra en fase final de desarrollo y
-                auditoría. La sección de swap inferior es una vista previa de la experiencia
-                de compra.
+                El contrato inteligente de EMRA (ERC-20) está desarrollado y probado, listo
+                para su despliegue en la red Polygon. La sección de swap se activa
+                automáticamente una vez desplegado.
               </p>
             </Reveal>
           </div>

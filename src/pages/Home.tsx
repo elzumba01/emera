@@ -7,6 +7,7 @@ import Compliance from '../sections/Compliance'
 import TokenShowcase from '../sections/TokenShowcase'
 import SwapSection from '../sections/SwapSection'
 import Emeralds from '../sections/Emeralds'
+import Gallery from '../sections/Gallery'
 import Footer from '../sections/Footer'
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
         <TokenShowcase />
         <SwapSection />
         <Emeralds />
+        <Gallery />
       </main>
       <Footer />
       <WhatsAppButton />

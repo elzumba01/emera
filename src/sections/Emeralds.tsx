@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion'
 import { Mountain, TrendingUp, Globe2, Sparkles, Images } from 'lucide-react'
 import Reveal from '../components/Reveal'
-import { DRIVE_PHOTOS_LINK } from '../config'
 
 const FACTS = [
   {
@@ -71,9 +70,7 @@ export default function Emeralds() {
 
             <Reveal delay={0.4}>
               <a
-                href={DRIVE_PHOTOS_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#galeria"
                 className="gold-border mt-8 inline-flex items-center gap-2.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-7 py-3.5 text-sm font-semibold text-emerald-100 transition-all duration-300 hover:scale-[1.03] hover:bg-emerald-500/20"
               >
                 <Images className="h-5 w-5 text-emerald-300" />
